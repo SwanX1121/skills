@@ -1,0 +1,3 @@
+interface:
+  display_name: "民族医药政策与新闻采集"
+  short_description: "按民族和地区续跑官网采集，编制 Word 汇编并核对最终未完成条目"
